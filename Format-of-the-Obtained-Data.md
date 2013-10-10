@@ -1,5 +1,5 @@
 ### vlc_source_354795041244374:
-1381400591.587101//> name of the video source> 
+1381400591.587101// < name of the video source >
 
 ### vlc_application_354795041244374:
 VideoPaneStarted,1381400600.323<br>
