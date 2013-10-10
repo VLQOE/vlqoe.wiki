@@ -2,9 +2,9 @@
 1381400591.587101//> name of the video source> 
 
 ### vlc_application_354795041244374:
-VideoPaneStarted,1381400600.323
-VideoPaneResumed,1381400600.901
-VideoPaneBackPressed,1381400669.462
+VideoPaneStarted,1381400600.323<CR>
+VideoPaneResumed,1381400600.901<CR>
+VideoPaneBackPressed,1381400669.462<CR>
 
 ### vlc_battery_354795041244374:
 99,100,2,5,Li-ion,350,4183,2,1381400665.012
