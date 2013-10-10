@@ -8,7 +8,9 @@ All timestamps are in milliseconds resolution.
 < VideoPaneStarted, VideoPaneResumed, VideoPaneBackPressed > ,  < timestamp > <br>
 
 ### vlc_battery_354795041244374:
-< battery % > , < scale > , 2, 5, < tech > , 350, <voltage> , 2, <timestamp>
+< remaining % >, < scale >, < plugged>, < battery status >, < tech >, < temperature >, < voltage >, < health >, <timestamp>
+plugged : < wireless, ac, usb > <br>
+health : < overvoltage, cold, dead, good, overheat, overvoltage, unknown> <br>
 
 ### vlc_content_354795041244374
 rtsp://194.47.148.112/ < name of the video source > , < timestamp > 
