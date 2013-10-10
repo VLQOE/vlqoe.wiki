@@ -1,5 +1,5 @@
 ### vlc_source_354795041244374:
-1381400591.587101//<name of the video source>
+1381400591.587101//> name of the video source> 
 
 ### vlc_application_354795041244374:
 VideoPaneStarted,1381400600.323
@@ -10,7 +10,7 @@ VideoPaneBackPressed,1381400669.462
 99,100,2,5,Li-ion,350,4183,2,1381400665.012
 
 ### vlc_content_354795041244374
-rtsp://194.47.148.112/<name of the video source>,1381400758.181
+rtsp://194.47.148.112/> <name of the video source> >,1381400758.181
 
 ### vlc_context_354795041244374:
 home,M,30,1381400588.856
