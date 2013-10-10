@@ -29,8 +29,9 @@ DisplayPicture// < timestamp >
 < latitude >, < longitude > , < timestamp > 
 
 ### vlc_nettype_354795041244374:
-< operator name > , < network type >,2, < timestamp > <br>
-network type : < 1xRTT, CDMA, EDGE, EHRPD, EVDO_0, EVDO_A, EVDO_B, GPRS, HSDPA, HSPA, HSPAP, HSUPA, IDEN, LTE, UMTS, UNKNOWN >
+< operator name > , < network type >, <data state >, < timestamp > <br>
+network type : < 1xRTT, CDMA, EDGE, EHRPD, EVDO_0, EVDO_A, EVDO_B, GPRS, HSDPA, HSPA, HSPAP, HSUPA, IDEN, LTE, UMTS, UNKNOWN > <br>
+data state : < DATA_DISCONNECTED, DATA_CONNECTING, DATA_CONNECTED, DATA_SUSPENDED > <br>
 ### vlc_packets_354795041244374:
 < rxpackets>, < txpackets >, < timestamp > 
 
