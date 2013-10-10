@@ -1,3 +1,5 @@
+The following files will be created within the '/sdcard/vlcplayer/' folder.
+
 ### vlc_source_354795041244374:
 1381400591.587101// < name of the video source >
 
