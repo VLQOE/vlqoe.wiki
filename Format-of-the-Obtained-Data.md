@@ -1,58 +1,50 @@
 The following files will be created within the '/sdcard/vlcplayer/' folder.
+All timestamps are in milliseconds resolution.
 
 ### vlc_source_354795041244374:
-1381400591.587101// < name of the video source >
+< timestamp > // < name of the video source >
 
 ### vlc_application_354795041244374:
-VideoPaneStarted,1381400600.323<br>
-VideoPaneResumed,1381400600.901<br>
-VideoPaneBackPressed,1381400669.462<br>
+< VideoPaneStarted, VideoPaneResumed, VideoPaneBackPressed > ,  < timestamp > <br>
 
 ### vlc_battery_354795041244374:
-99,100,2,5,Li-ion,350,4183,2,1381400665.012
+< battery % > , < scale > , 2, 5, < tech > , 350, <voltage> , 2, <timestamp>
 
 ### vlc_content_354795041244374
-rtsp://194.47.148.112/ < name of the video source > ,1381400758.181
+rtsp://194.47.148.112/ < name of the video source > , < timestamp > 
 
 ### vlc_context_354795041244374:
-home,M,30,1381400588.856
+< home,office,street,outdoor-other, indoor-other >, <gender> , <age> , < timestamp > 
 
 ### vlc_controls_354795041244374:
-touch,1381400867.149<br>
-seek,1381400867.156<br>
-pause,1381400864.911<br>
-play,1381400881.190<br>
+< touch, seek, pause, play > , < timestamp > <br>
 
 ### vlc_frames_354795041244374:
-DisplayPicture//1381400886.910317
+DisplayPicture// < timestamp > 
 
 ### vlc_freeze_354795041244374:
-0,1381400957.314
+0, < timestamp > 
 
 ### vlc_location_354795041244374:
-56.1824486,15.5911882,1381401025.060
+< latitude >, < longitude > , < timestamp > 
 
 ### vlc_nettype_354795041244374:
-< operator name > ,8,2,1381400763.499
+< operator name > ,8,2, < timestamp > 
 
 ### vlc_packets_354795041244374:
-15001,3617,1381401043.957
+< rxpackets>, < txpackets >, < timestamp > 
 
 ### vlc_ratings_354795041244374:
-3,1381400955.644<br>
-4,1381400955.931<br>
-5,1381400956.220<br>
-2,1381400956.635<br>
-1,1381400956.975<br>
+< UR (1, 2, 3, 4, 5) >, < timestamp > <br>
 
 ### vlc_rebuffer_354795041244374:
-1381401032.788785//Buffering<br>
-1381401032.788981//Buffering<br>
+< timestamp > // Buffering<br>
+< timestamp > // Buffering<br>
 
 ### vlc_screen_354795041244374:
-brightness,0.03636738,1381400867.034<br>
-orientation,1,1381400953.289<br>
-orientation,1,1381401006.912<br>
+brightness,0.03636738, < timestamp > <br>
+orientation,1, < timestamp > <br>
+orientation,1, < timestamp > <br>
 
 ### vlc_wifiRSSI_354795041244374:
--57,1381401499.933
+< wifi rssi >, < timestamp > 
