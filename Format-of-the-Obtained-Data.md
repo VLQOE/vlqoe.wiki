@@ -13,10 +13,10 @@ plugged : < wireless, ac, usb > <br>
 health : < overvoltage, cold, dead, good, overheat, overvoltage, unknown> <br>
 
 ### vlc_content_354795041244374
-rtsp://194.47.148.112/ < name of the video source > , < timestamp > 
+rtsp://<IPAddress>/ < name of the video source > , < timestamp > 
 
 ### vlc_context_354795041244374:
-< home,office,street,outdoor-other, indoor-other >, <gender> , <age> , < timestamp > 
+< home, office, street, outdoor-other, indoor-other >, < gender >, < age >, < timestamp > 
 
 ### vlc_controls_354795041244374:
 < touch, seek, pause, play > , < timestamp > <br>
@@ -41,7 +41,6 @@ data state : < DATA_DISCONNECTED, DATA_CONNECTING, DATA_CONNECTED, DATA_SUSPENDE
 < UR (1, 2, 3, 4, 5) >, < timestamp > <br>
 
 ### vlc_rebuffer_354795041244374:
-< timestamp > // Buffering<br>
 < timestamp > // Buffering<br>
 
 ### vlc_screen_354795041244374:
