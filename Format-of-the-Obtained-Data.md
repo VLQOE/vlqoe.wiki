@@ -50,3 +50,6 @@ orientation,1, < timestamp > <br>
 
 ### vlc_wifiRSSI_XXXX
 < wifi rssi >, < timestamp > 
+
+### vlc_harware_XXXX
+< deviceModel >, < deviceBrand >, < deviceCpu >, < deviceName >, < deviceHardware >, < deviceProduct >, <deviceSerial >, < deviceRadioVersion >, < deviceProperty >, < timestamp >
