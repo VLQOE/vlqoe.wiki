@@ -2,7 +2,7 @@
 If you would like to help science, after you watch a video and assess the quality of it, please submit your data by clicking on the Submit Data button. The Submit Data button is placed at the bottom of the items listed that appear when the Settings button of the device is pressed. 
 
 
-![Submit Data Button](https://github.com/VLQOE/vlqoe/blob/master/snapshots/Submit.png)
+![Submit Data Button](snapshots/Submit.png)
 
 ### Requirements<br>
 The software runs on Android smartphone.
