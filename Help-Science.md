@@ -3,4 +3,4 @@ If you would like to help science, after you watch a video and assess the qualit
 ### Requirements<br>
 The software runs on Android smartphone.
 ### Confidentiality <br>
-The data captured for the research does not include any personally identifiable information about you. By participating, you understand and agree that the data and information gathered during this study may be used by Blekinge Institute of Technology and published and/or disclosed by Blekinge Institute of Technology to others outside of Blekinge Institute of Technology. 
+The data captured for the research does not include any personally identifiable information about you. By submitting your data, you understand and agree that the data and information gathered during this study may be used by Blekinge Institute of Technology and published and/or disclosed by Blekinge Institute of Technology to others outside of Blekinge Institute of Technology. 
