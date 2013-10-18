@@ -1,5 +1,5 @@
 # Submit Scientific Data to Ftp Server<br>
-If you would like to help science, after you watch a video and assess the quality of it, please submit your data by clicking on the Submit Data. The Submit Data button is placed at the bottom of the items listed that appear when the Settings button of the device is pressed. 
+If you would like to help science, after you watch a video and assess the quality of it, please submit your data by clicking on the Submit Data button. The Submit Data button is placed at the bottom of the items listed that appear when the Settings button of the device is pressed. 
 ## Requirements<br>
 The software runs on Android smartphone.
 ## Confidentiality <br>
