@@ -1,3 +1,7 @@
+Depreciated. Please read [data structure](https://github.com/VLQOE/vlqoe/blob/master/readme/data_description.txt)
+
+
+
 The following files will be created within the '/sdcard/vlcplayer/' folder.
 All timestamps are in milliseconds resolution. XXXX is the device ID.
 
