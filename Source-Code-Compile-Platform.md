@@ -1,4 +1,4 @@
-Depreciated. Please use the instructions in [readme]
+Depreciated. Please use the instructions in [[readme](https://github.com/VLQOE/vlqoe/tree/master/readme)]
 
 **Kernel Version:** 3.8.0-29-generic <br>
 **Linux version:** Ubuntu 12.04 LTS <br>
